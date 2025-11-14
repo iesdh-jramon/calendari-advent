@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calendari d’Advent · Exercicis de Text (JS)</title>
+
+    <!-- Estils generals -->
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+<header>
+    <h1>Calendari d’Advent · 24 reptes molt fàcils de text (JS)</h1>
+    <div class="sub">
+        1r Batx. — HTML &amp; CSS ja fets; programeu només les <strong>funcions</strong> en JS.
+        El botó mostra estat:
+        <strong class="btn state ok">Verd = passa</strong>,
+        <strong class="btn state warn">Taronja = pendent</strong>,
+        <strong class="btn state err">Vermell = falla</strong>.
+    </div>
+    <div class="toolbar">
+        <button id="runAll" class="tiny">Executa-ho tot</button>
+        <button id="resetAll" class="tiny ghost">Reinicia sortides</button>
+    </div>
+</header>
+
+<main class="grid" id="grid"></main>
+
+<footer>
+    Consell: comproveu amb diversos casos! Podeu afegir <code>console.log</code> a les funcions.
+</footer>
+
+<!-- Lògica de l’aplicació -->
+<script src="logic.js"></script>
+
+<!-- Fitxer on els alumnes escriuran les seves funcions -->
+<script src="respostes.js"></script>
+</body>
+</html>
